@@ -6,7 +6,7 @@ Multi-platform Docker container with utilities to process CSV files (`csvkit`, `
 [![Docker Build](https://github.com/leplusorg/docker-csv/workflows/Docker/badge.svg)](https://github.com/leplusorg/docker-csv/actions?query=workflow:"Docker")
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/csv)](https://hub.docker.com/r/leplusorg/csv)
 [![Docker Pulls](https://img.shields.io/docker/pulls/leplusorg/csv)](https://hub.docker.com/r/leplusorg/csv)
-[![Docker Version](https://img.shields.io/docker/v/leplusorg/csv?sort=semver)](https://hub.docker.com/r/leplusorg/csv)
+[![Docker Version](https://img.shields.io/github/v/release/leplusorg/docker-csv?sort=semver)](https://hub.docker.com/r/leplusorg/csv)
 [![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/10076/badge)](https://bestpractices.coreinfrastructure.org/projects/10076)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/leplusorg/docker-csv/badge)](https://securityscorecards.dev/viewer/?uri=github.com/leplusorg/docker-csv)
 
