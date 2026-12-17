@@ -22,7 +22,7 @@ RUN apk upgrade --no-cache \
     grep=3.12-r0 \
     miller=6.16.0-r7 \
     pandoc-cli=3.10-r0 \
-    pipx=1.14.0-r0 \
+    pipx=1.18.16-r0 \
     py3-pip=26.1.2-r1 \
     python3=3.14.11-r0 \
     sed=4.9-r2 \
