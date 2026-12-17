@@ -25,7 +25,7 @@ RUN apk upgrade --no-cache \
     pipx=1.14.0-r0 \
     py3-pip=26.2.1-r1 \
     python3=3.14.11-r0 \
-    sed=4.9-r2 \
+    sed=4.10-r0 \
     yq-go=4.54.1-r1 \
     && apk cache --no-cache clean \
     && rm -rf /var/cache/apk/*
