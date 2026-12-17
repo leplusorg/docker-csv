@@ -13,20 +13,20 @@ SHELL ["/bin/ash", "-euo", "pipefail", "-c"]
 
 RUN apk upgrade --no-cache \
     && apk add --no-cache \
-    coreutils=9.11-r0 \
+    coreutils=9.11-r3 \
     csvq=1.18.1-r29 \
     curl=8.24.0-r0 \
-    dasel=2.8.1-r17 \
+    dasel=3.11.2-r0 \
     gawk=5.3.2-r2 \
-    git=2.54.1-r0 \
+    git=2.56.1-r0 \
     grep=3.12-r0 \
     miller=6.16.0-r7 \
-    pandoc-cli=3.10-r0 \
-    pipx=1.14.0-r0 \
-    py3-pip=26.1.2-r1 \
+    pandoc-cli=3.14-r0 \
+    pipx=1.18.16-r0 \
+    py3-pip=26.2.1-r1 \
     python3=3.14.11-r0 \
-    sed=4.9-r2 \
-    yq-go=4.53.3-r2 \
+    sed=4.10-r0 \
+    yq-go=4.54.1-r1 \
     && apk cache --no-cache clean \
     && rm -rf /var/cache/apk/*
 
