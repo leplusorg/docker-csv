@@ -5,6 +5,7 @@ Multi-platform Docker image and GitHub Action with utilities to process, query a
 Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/csv).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](csv/Dockerfile)
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub-Marketplace-blue)](https://github.com/marketplace/actions/csv-tools)
 [![Docker Build](https://github.com/leplusorg/docker-csv/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-csv/actions?query=workflow:"Docker"+branch:main)
 [![Action Test](https://github.com/leplusorg/docker-csv/actions/workflows/action-test.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-csv/actions?query=workflow:"Action%20Test"+branch:main)
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/csv)](https://hub.docker.com/r/leplusorg/csv)
@@ -81,7 +82,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Convert CSV to JSON
-        uses: leplusorg/docker-csv@v3.25.0
+        uses: leplusorg/docker-csv@7094e1d44004f356d19fb27b6b69af952ae10f55 # v3.25.0
         with:
           args: csvjson input.csv > output.json
 ```
@@ -102,7 +103,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Convert CSV to JSON
-  uses: leplusorg/docker-csv@v3.25.0
+  uses: leplusorg/docker-csv@7094e1d44004f356d19fb27b6b69af952ae10f55 # v3.25.0
   with:
     network: default
     args: csvjson input.csv > output.json
@@ -130,10 +131,11 @@ The action runs the `leplusorg/csv` image matching the release you pin it to:
 reads the version from its own code (the base image version in
 [`csv/Dockerfile`](csv/Dockerfile), which is also what names each release), so
 pinning to the release's full commit SHA works the same way and is the safest
-option, since a SHA cannot be moved like a tag can:
+option, since a SHA cannot be moved like a tag can. That is the form the
+examples above use:
 
 ```yaml
-- uses: leplusorg/docker-csv@<full commit SHA of the release> # v3.25.0
+- uses: leplusorg/docker-csv@7094e1d44004f356d19fb27b6b69af952ae10f55 # v3.25.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
