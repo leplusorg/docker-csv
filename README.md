@@ -1,6 +1,8 @@
 # CSV
 
-Multi-platform Docker container with utilities to process CSV files (`csvkit`, `csvcut`, `csvgrep`, `csvsql`, `csvjson`, `csvq`...).
+Multi-platform Docker image and GitHub Action with utilities to process, query and convert CSV files (`csvkit`, `csvcut`, `csvgrep`, `csvsql`, `csvjson`, `csvq`, `miller`...).
+
+Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/csv).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](csv/Dockerfile)
 [![Docker Build](https://github.com/leplusorg/docker-csv/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-csv/actions?query=workflow:"Docker"+branch:main)
