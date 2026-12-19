@@ -16,7 +16,7 @@ services:
         csvq --version # csvq
         csvsql --version # csvkit
         curl --version # curl
-        dasel --version # dasel
+        dasel version # dasel
         git --version # git
         grep --version # grep
         mlr --version # miller
