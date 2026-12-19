@@ -82,7 +82,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Convert CSV to JSON
-        uses: leplusorg/docker-csv@v3.25.0
+        uses: leplusorg/docker-csv@7094e1d44004f356d19fb27b6b69af952ae10f55 # v3.25.0
         with:
           args: csvjson input.csv > output.json
 ```
@@ -103,7 +103,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Convert CSV to JSON
-  uses: leplusorg/docker-csv@v3.25.0
+  uses: leplusorg/docker-csv@7094e1d44004f356d19fb27b6b69af952ae10f55 # v3.25.0
   with:
     network: default
     args: csvjson input.csv > output.json
@@ -131,10 +131,11 @@ The action runs the `leplusorg/csv` image matching the release you pin it to:
 reads the version from its own code (the base image version in
 [`csv/Dockerfile`](csv/Dockerfile), which is also what names each release), so
 pinning to the release's full commit SHA works the same way and is the safest
-option, since a SHA cannot be moved like a tag can:
+option, since a SHA cannot be moved like a tag can. That is the form the
+examples above use:
 
 ```yaml
-- uses: leplusorg/docker-csv@<full commit SHA of the release> # v3.25.0
+- uses: leplusorg/docker-csv@7094e1d44004f356d19fb27b6b69af952ae10f55 # v3.25.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
