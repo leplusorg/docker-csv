@@ -64,7 +64,7 @@ jobs:
           IFS=$'\n\t'
           printf 'name,age\nalice,30\nbob,40\n' > input.csv
       - name: Run a command with the published action
-        uses: leplusorg/docker-csv@v3.25.0
+        uses: leplusorg/docker-csv@v2027.1.0
         with:
           args: "csvcut -c name input.csv > output.csv"
       - name: Check that the output was produced
@@ -74,7 +74,7 @@ jobs:
           IFS=$'\n\t'
           grep -q alice output.csv && ! grep -q age output.csv
       - name: Check that the container has no network by default
-        uses: leplusorg/docker-csv@v3.25.0
+        uses: leplusorg/docker-csv@v2027.1.0
         with:
           # With "--network none" the routing table is empty (header only).
           args: test "$(wc -l < /proc/net/route)" -eq 1

@@ -82,7 +82,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Convert CSV to JSON
-        uses: leplusorg/docker-csv@7094e1d44004f356d19fb27b6b69af952ae10f55 # v3.25.0
+        uses: leplusorg/docker-csv@a83572669b6098ec5fce36eb8a6251ca7fbd7d58 # v2027.1.0
         with:
           args: csvjson input.csv > output.json
 ```
@@ -103,7 +103,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Convert CSV to JSON
-  uses: leplusorg/docker-csv@7094e1d44004f356d19fb27b6b69af952ae10f55 # v3.25.0
+  uses: leplusorg/docker-csv@a83572669b6098ec5fce36eb8a6251ca7fbd7d58 # v2027.1.0
   with:
     network: default
     args: csvjson input.csv > output.json
@@ -134,13 +134,13 @@ SHA works the same way and is the safest option, since a SHA cannot be moved
 like a tag can. That is the form the examples above use:
 
 ```yaml
-- uses: leplusorg/docker-csv@7094e1d44004f356d19fb27b6b69af952ae10f55 # v3.25.0
+- uses: leplusorg/docker-csv@a83572669b6098ec5fce36eb8a6251ca7fbd7d58 # v2027.1.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
 same value, pinning the action gives you a reproducible tool set without any
 extra configuration, and Dependabot or Renovate can update the pin (using the
-trailing `# v3.25.0` comment) with nothing else to keep in sync.
+trailing `# v2027.1.0` comment) with nothing else to keep in sync.
 
 Versions are calendar versions, `YYYY.M.PATCH`: the image is released every
 month with the package updates merged since the previous release, and the patch
